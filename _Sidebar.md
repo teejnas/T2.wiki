@@ -1,0 +1,1 @@
+https://github.com/teejnas/T2/wiki/Problem-defination#welcome-to-team-c-12
